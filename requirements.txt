@@ -1,0 +1,40 @@
+# Core LangChain course stack
+langchain==1.3.4
+langchain-core==1.4.2
+langchain-classic==1.0.7
+langchain-community==0.4.2
+langchain-openai==1.2.2
+langchain-deepseek==1.1.0
+langchain-text-splitters==1.1.2
+langgraph==1.2.4
+openai==2.41.0
+
+# Utilities
+python-dotenv==1.2.2
+loguru==0.7.3
+numpy==2.4.6
+httpx==0.28.1
+requests==2.34.2
+grandalf==0.8
+
+# 09 Embedding / 10 RAG
+dashscope==1.25.21
+redis==8.0.0
+pypdf==6.13.1
+docx2txt==0.9
+python-docx==1.2.0
+unstructured==0.18.32
+langchain-unstructured==1.0.1
+
+# 11 MCP
+mcp==1.27.2
+
+# 03 Ollama / optional local model demos
+langchain-ollama==1.1.0
+
+# Note:
+# - SiliconFlow Qwen3-Embedding-8B uses the OpenAI-compatible API, so no extra
+#   SiliconFlow package is needed.
+# - langchain-redis / redisvl were intentionally not pinned here because the
+#   currently resolved versions require langchain-core<0.4 or source builds that
+#   conflict with this LangChain 1.x environment.
